@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: #f0f2f5;
+}
+
+.chat-container {
+  background: #fff;
+  width: 400px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+}
+
+#chat-box {
+  height: 300px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* espace vertical entre les messages */
+}
+
+.message {
+  padding: 8px 12px; /* plus de padding pour le texte */
+  border-radius: 10px;
+  display: inline-block;
+  word-wrap: break-word;
+  max-width: 80%; /* pour éviter que ça prenne toute la largeur */
+}
+
+/* utilisateur */
+.user {
+  background: #4a90e2;
+  color: white;
+  align-self: flex-end;
+  margin-left: 20%; /* pour espacer du bord gauche */
+}
+
+/* bot */
+.bot {
+  background: #e0e0e0;
+  color: black;
+  align-self: flex-start;
+  margin-right: 20%; /* pour espacer du bord droit */
+}
+
+.input-container {
+  display: flex;
+}
+
+input#message {
+  flex: 1;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+button {
+  padding: 10px 15px;
+  margin-left: 5px;
+  border: none;
+  background: #4a90e2;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #357ABD;
+}
