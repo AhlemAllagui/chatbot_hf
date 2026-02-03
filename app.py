@@ -11,7 +11,7 @@ headers = {
     "Content-Type": "application/json"
 }
 
-# petites réponses fixes pour cohérence
+
 chatbot_memory = {
     "hello": "Hello",
     "how are you ?": "I am fine",
@@ -31,7 +31,7 @@ def chat():
     if user_message in chatbot_memory:
         return jsonify({"response": chatbot_memory[user_message]})
 
-    # Sinon, on envoie à Hugging Face
+   
     payload = {
         "model": "facebook/blenderbot-90M",
         "input": user_message,
